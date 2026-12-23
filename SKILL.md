@@ -45,7 +45,7 @@ Usa la fórmula: **"Ayudo a [público] a lograr [beneficio que desea] sin [conse
 - Encabezado: `Puesto | tecnología | tecnología`, y debajo organización y fechas. Así no hay que repetir "usando..." en cada viñeta. Si la persona prefiere cerrar las viñetas con "Usando: ...", respétalo.
 - De 3 a 5 viñetas por puesto. Une las que hablan de lo mismo.
 - Empieza cada viñeta con el logro en negrita: verbo en pasado y resultado.
-- Aplica la misma fórmula: a quién ayudó, qué logró y sin qué problema. Varía la redacción y omite el "sin" cuando quede forzado.
+- La fórmula del perfil sirve para pensar cada viñeta (a quién ayudó, qué logró, qué evitó), pero no hay que escribirla completa en todas. Incluye el "para qué" o el "sin" solo si la persona lo confirmó; si no, deja el hecho solo.
 
 **Ejemplo**
 
@@ -59,9 +59,39 @@ Sé específico: framework, librería y servicio en lugar de una caja grande. "A
 
 Categorías habituales: Frontend, Backend, Bases de datos, Cloud, Testing, DevOps y herramientas. Las habilidades blandas convencen más en una frase con un hecho real que en una lista de adjetivos.
 
-## Revisión final
+## El refutador (obligatorio antes de entregar)
 
-- Ortografía, tildes, palabras repetidas y nombres oficiales de productos.
-- Fechas coherentes entre sí.
-- El perfil, los encabezados y las habilidades no se contradicen.
-- Cada tecnología listada se puede explicar en una entrevista.
+Quien redacta tiende a dar por bueno lo que acaba de escribir, incluidas sus propias invenciones. Por eso, antes de entregar, cambia de papel: eres un reclutador escéptico y el entrevistador técnico, y tu trabajo es tumbar el CV. Si puedes usar un subagente, dale solo el CV final, el original, el puesto objetivo y esta sección, para que lo lea sin tus justificaciones. Si no, haz la pasada tú, línea por línea.
+
+A cada línea pregúntale: ¿es verdad y consta en el original o lo confirmó la persona? ¿La puede defender con un ejemplo? ¿Suma para el puesto? ¿Le resta valor o confianza?
+
+**Confianza**
+- Títulos o grados que aún no se tienen. Requisitos concluidos sin título entregado es "egresado/a", no "ingeniero/a" ni "licenciado/a".
+- Puestos inflados ("Full Stack" sin backend, "Senior" o "líder" sin evidencia).
+- Versiones que la persona no usó o posteriores a las fechas del proyecto.
+- Beneficios, cifras o "para que / sin..." deducidos por quien redacta.
+- Referencias que no se pueden verificar o sin medio de contacto autorizado.
+
+**Autodescalificación**
+- "Junior", "básico", "en proceso", "en actualización", "experiencia académica", "familiarización". Muestra el nivel con el contexto (puesto, proyecto académico) o quita lo que sea demasiado débil. Los niveles de idioma sí se indican.
+
+**Relleno**
+- Objetivo y perfil que repiten lo mismo.
+- Listas de adjetivos ("responsable, organizada...") sin un hecho que los respalde.
+- Frases forzadas para cumplir una fórmula, y viñetas de tareas sin aporte.
+- Ofimática como tecnología en un perfil técnico, salvo que el puesto la pida.
+- Información duplicada entre secciones.
+
+**Presentación**
+- Enlaces con parámetros de rastreo, teléfono sin código de país, correo poco profesional.
+- Datos que sobran: foto, cédula, edad, estado civil, dirección exacta (salvo que el mercado local los exija).
+- Ortografía, tildes, palabras repetidas, tiempos verbales mezclados y nombres oficiales de productos.
+- Fechas incoherentes, o perfil, encabezados y habilidades que se contradicen.
+
+La lista no es exhaustiva: anota cualquier otra cosa que te haría dudar de la persona.
+
+**Qué hacer con cada hallazgo**
+1. Corrígelo si la corrección no requiere datos nuevos.
+2. Si requiere un dato, pregúntalo. Mientras no haya respuesta, deja la versión más modesta que sea cierta.
+3. Vuelve a pasar el refutador sobre lo que cambiaste, porque las correcciones también introducen errores.
+4. Informa en una lista corta: qué encontraste, por qué restaba y cómo quedó, incluyendo los errores que hayas introducido tú. Si la persona quiere revisar antes, propón los cambios en lugar de aplicarlos.
