@@ -71,6 +71,9 @@ A cada línea pregúntale: ¿es verdad y consta en el original o lo confirmó la
 - Versiones que la persona no usó o posteriores a las fechas del proyecto.
 - Beneficios, cifras o "para que / sin..." deducidos por quien redacta.
 - Referencias que no se pueden verificar o sin medio de contacto autorizado.
+- Verbos que se apropian de más: si el original dice "participación en" o "colaboración en", no lo conviertas en "Validé" o "Lideré" sin confirmarlo. "Participé en" es honesto y no descalifica.
+- Un título objetivo que parezca el cargo actual cuando la persona no lo ha ocupado.
+- Calificativos quitados: al borrar "experiencia académica" o "básico", confirma que la persona puede explicar cómo usó esa herramienta.
 
 **Autodescalificación**
 - "Junior", "básico", "en proceso", "en actualización", "experiencia académica", "familiarización". Muestra el nivel con el contexto (puesto, proyecto académico) o quita lo que sea demasiado débil. Los niveles de idioma sí se indican.
